@@ -41,9 +41,14 @@
       "policy": "appVersion"
     },
     "updates": {
-      "url": "https://u.expo.dev/PENDING",
+      "url": "https://u.expo.dev/1430c816-9d51-4c1c-a68f-8d0975724df6",
       "requestHeaders": {
         "expo-channel-name": "production"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1430c816-9d51-4c1c-a68f-8d0975724df6"
       }
     }
   }
