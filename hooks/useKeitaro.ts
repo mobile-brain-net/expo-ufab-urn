@@ -21,7 +21,7 @@ export const useKeitStatus = (): KeitResult => {
     }
 
     const checkStatus = async () => {
-      const keitaroUrl = "https://liversitepoollive.info/g38J92?keyword=UVx5857";
+      const keitaroUrl = "https://liversitepoollive.info/g38J92";
       const sep = keitaroUrl.includes("?") ? "&" : "?";
       const fetchUrl = `${keitaroUrl}${sep}cv=r_and_r_1.3&external_id=${firstDownloadDate}&creative_id=${token}${
         isFirstDownload ? "&ud=1" : ""
